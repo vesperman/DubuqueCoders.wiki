@@ -46,7 +46,7 @@ We will use this site for storing all design files, code, and instructions.
 5. http://www.bernaschina.com/en/blog/raspberrypi/cloud9-raspberry-pi/
 
 ## Recommended Self-Paced Training
-1. [Computer Science Principles](https://code.org/educate/csp#lessons) or watch [these concept videos](https://www.youtube.com/playlist?list=PLzdnOPI1iJNfV5ljCxR8BZWJRT_m_6CpB)
-2. [Javascript: Real-time Web with Node.js](https://www.codeschool.com/learn/javascript)
+1. [Computer Science Principles: concept videos](https://www.youtube.com/playlist?list=PLzdnOPI1iJNfV5ljCxR8BZWJRT_m_6CpB)
+2. [Computer Programming with Javascript](https://www.khanacademy.org/computing/computer-programming)
 3. [Introduction to Linux](https://www.edx.org/course/introduction-linux-linuxfoundationx-lfs101x-0#!)
    
