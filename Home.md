@@ -3,7 +3,7 @@ Welcome to the DubuqueCoders wiki!
 # Inspiration
 Coding is more about creating your own future than it is about computers.  Anyone can learn to code and everyone should experience the joy of solving problems using software. Watch these videos to learn more:
 
-1. [Dancing with Codes](https://vialogues.com/vialogues/play/18144/) - Miral Kotb, the CEO of iLuminate (http://iluminate....), explains how two seemingly irrelevant childhood interests, dancing and coding, merge and become foundations of her creative performance productions that fuse dance, music, light and technology.  [Did you think about "code" when you watch this video?](http://iluminate.com/videos/wendy-williams-show/)
+1. [Dancing with Codes](https://vialogues.com/vialogues/play/18144/) - Miral Kotb, the CEO of iLuminate (http://iluminate.com/), explains how two seemingly irrelevant childhood interests, dancing and coding, merge and become foundations of her creative performance productions that fuse dance, music, light and technology.  [Did you think about "code" when you watch this video?](http://iluminate.com/videos/wendy-williams-show/)
 2. [Code Stars](https://www.youtube.com/watch?v=dU1xS07N-FA) - Learn about a new "superpower" that isn't being taught in 90% of US schools.
 3. [Change the World](https://www.youtube.com/watch?time_continue=1&v=mFPg96gdPkc) - Computer science is a foundational field that opens doors for all boys and girls.
 4. [John Deere Forestry] (https://www.youtube.com/watch?v=nC8bsqzkSOQ) - Software helping harvest trees?
