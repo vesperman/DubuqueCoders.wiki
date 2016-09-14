@@ -1,14 +1,22 @@
-# Goal
+## Goal
 Design and build a remote controlled jack-o-lantern to experiment with coding for embedded systems and web services.
 
-# Teams
-Members of the Dubuque Coders work as teams to solve software and hardware problems to create a solution.
+## Teams
+Members of the Dubuque Coders work as teams to solve software and hardware problems to create a working solution.
 
-# Schedule
+## Schedule
 Demonstrate a working prototype on Halloween (Monday, October 31, 2016).
 
-# Tools
+## Details
+We will make remote controlled jack-o-lanterns using a RaspberryPi and Amazon Web Services.  The ultimate goal would be to create something like this.  [Remote controlled Jack-o-Lantern](https://m.youtube.com/watch?v=97H0MlAh7zg)  We will start with just the LED flashing on a RaspberryPi using nodeJS. Next we would connect it to the Internet with Amazon Web Services(AWS).  The students will build something similar to this with LEDs and RaspberryPi installed inside a carved pumpkin. [IoT: raspberry pi 3 blink led from iphone](https://m.youtube.com/watch?v=5K5-Fi2Deuw)
 
+Students will use this as a starting point for AWS integration. 
+http://docs.aws.amazon.com/iot/latest/developerguide/iot-device-sdk-node.html
+
+Plan to finish before Halloween!  
+
+
+## Tools
 1. **[AWS Educate Starter Kit](https://aws.amazon.com/education/awseducate/)** -
 We will use the [AWS IoT](https://aws.amazon.com/iot/) services for our projects. 
 2. **[GitHub](https://github.com/vesperman/DubuqueCoders/)** -
