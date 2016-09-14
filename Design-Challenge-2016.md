@@ -24,7 +24,7 @@ We will use this site for storing all design files, code, and instructions.
 3. **[Cloud 9](https://c9.io/)** -
 This is primary integrated development environment this project will use for coding.
 
-# Examples of existing projects for reference
+## Examples of existing projects for reference
 1. http://www.instructables.com/id/Halloween-IOT-Pumpkin-Patch/
 2. http://thomasphorton.com/control-raspberry-pi-gpio-pins-with-nodejs/
 3. http://docs.aws.amazon.com/iot/latest/developerguide/iot-device-sdk-node.html
