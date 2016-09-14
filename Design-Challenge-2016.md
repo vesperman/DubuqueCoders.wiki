@@ -46,6 +46,7 @@ We will use this site for storing all design files, code, and instructions.
 5. http://www.bernaschina.com/en/blog/raspberrypi/cloud9-raspberry-pi/
 
 ## Recommended Self-Paced Training
+A wise computer science teacher once told me that videos and small training exercises are more effective than reading a large text book on the subject.  I agree, so here are few websites to fill in the knowledge gaps.
 1. [Computer Science Principles: concept videos](https://www.youtube.com/playlist?list=PLzdnOPI1iJNfV5ljCxR8BZWJRT_m_6CpB)
 2. [Computer Programming with Javascript](https://www.khanacademy.org/computing/computer-programming)
 3. [Introduction to Linux](https://www.edx.org/course/introduction-linux-linuxfoundationx-lfs101x-0#!)
