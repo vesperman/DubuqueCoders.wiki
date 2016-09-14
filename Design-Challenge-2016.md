@@ -4,6 +4,9 @@ Design and build a remote controlled jack-o-lantern to experiment with coding fo
 # Teams
 Members of the Dubuque Coders work as teams to solve software and hardware problems to create a solution.
 
+# Schedule
+Demonstrate a working prototype on Halloween (Monday, October 31, 2016).
+
 # Tools
 
 1. **[AWS Educate Starter Kit](https://aws.amazon.com/education/awseducate/)** -
@@ -14,6 +17,10 @@ We will use this site for storing all design files, code, and instructions.
 This is primary integrated development environment this project will use for coding.
 
 # Examples of existing projects for reference
+1. http://www.instructables.com/id/Halloween-IOT-Pumpkin-Patch/
+2. http://thomasphorton.com/control-raspberry-pi-gpio-pins-with-nodejs/
+3. http://docs.aws.amazon.com/iot/latest/developerguide/iot-device-sdk-node.html
+4. https://www.linkedin.com/pulse/prepare-your-raspberry-pi-work-aws-iot-kay-lerch
 
-http://www.instructables.com/id/Halloween-IOT-Pumpkin-Patch/
+
    
