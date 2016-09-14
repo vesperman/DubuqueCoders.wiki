@@ -13,6 +13,9 @@ We will make remote controlled jack-o-lanterns using a RaspberryPi and Amazon We
 Students will use this as a starting point for AWS integration. 
 http://docs.aws.amazon.com/iot/latest/developerguide/iot-device-sdk-node.html
 
+Track project using https://waffle.io/vesperman/DubuqueCoders/.
+[Join the project now!] (https://waffle.io/vesperman/DubuqueCoders/join)
+
 Plan to finish before Halloween!  
 
 
@@ -23,12 +26,14 @@ We will use the [AWS IoT](https://aws.amazon.com/iot/) services for our projects
 We will use this site for storing all design files, code, and instructions.
 3. **[Cloud 9](https://c9.io/)** -
 This is primary integrated development environment this project will use for coding.
+4. https://waffle.io/
 
 ## Examples of existing projects for reference
 1. http://www.instructables.com/id/Halloween-IOT-Pumpkin-Patch/
 2. http://thomasphorton.com/control-raspberry-pi-gpio-pins-with-nodejs/
 3. http://docs.aws.amazon.com/iot/latest/developerguide/iot-device-sdk-node.html
 4. https://www.linkedin.com/pulse/prepare-your-raspberry-pi-work-aws-iot-kay-lerch
+5. http://www.bernaschina.com/en/blog/raspberrypi/cloud9-raspberry-pi/
 
 
    
