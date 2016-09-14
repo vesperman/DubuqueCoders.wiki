@@ -16,7 +16,7 @@ Drew Harwell
 Demonstrate a working prototype on Halloween (Monday, October 31, 2016).
 
 ## Details
-We will make remote controlled jack-o-lanterns using a RaspberryPi and Amazon Web Services.  The ultimate goal would be to create something like this [Remote controlled Jack-o-Lantern](https://m.youtube.com/watch?v=97H0MlAh7zg).  We will start with just the LED flashing on a RaspberryPi using nodeJS. Next we would connect it to the Internet with Amazon Web Services(AWS).  The students will prototype something similar to this video with LEDs and RaspberryPi installed inside a carved pumpkin. [IoT: raspberry pi 3 blink led from iphone](https://m.youtube.com/watch?v=5K5-Fi2Deuw)
+We will make remote controlled jack-o-lanterns using a RaspberryPi and Amazon Web Services.  The ultimate goal would be to create something like this [Remote controlled Jack-o-Lantern](https://m.youtube.com/watch?v=97H0MlAh7zg).  We will start with just the LED flashing on a RaspberryPi using nodeJS. Next we may connect it to the Internet with Amazon Web Services(AWS).  The students will prototype something similar to this video with LEDs and RaspberryPi installed inside a carved pumpkin. [IoT: raspberry pi 3 blink led from iphone](https://m.youtube.com/watch?v=5K5-Fi2Deuw)
 
 Students will use this as a starting point for AWS integration. 
 http://docs.aws.amazon.com/iot/latest/developerguide/iot-device-sdk-node.html
@@ -45,5 +45,9 @@ We will use this site for storing all design files, code, and instructions.
 4. https://www.linkedin.com/pulse/prepare-your-raspberry-pi-work-aws-iot-kay-lerch
 5. http://www.bernaschina.com/en/blog/raspberrypi/cloud9-raspberry-pi/
 
+## Recommended Self-Paced Training
+1. [The Beauty and Joy of Computing - CS Principles Part 1](https://www.edx.org/course/beauty-joy-computing-cs-principles-part-uc-berkeleyx-bjc-12x)
+2. [Introduction to Linux](https://www.edx.org/course/introduction-linux-linuxfoundationx-lfs101x-0#!)
+3. [Computer Science Principles](https://code.org/educate/csp#lessons) or watch [these videos](https://www.youtube.com/playlist?list=PLzdnOPI1iJNfV5ljCxR8BZWJRT_m_6CpB)
 
    
