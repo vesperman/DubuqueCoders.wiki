@@ -8,5 +8,5 @@ Coding is more about creating your own future than it is about computers.  Anyon
 3. [Change the World](https://www.youtube.com/watch?time_continue=1&v=mFPg96gdPkc) - Computer science is a foundational field that opens doors for all boys and girls.
 4. [John Deere Forestry] (https://www.youtube.com/watch?v=nC8bsqzkSOQ) - Software helping harvest trees?
 5. [John Deere, ISG and the technology to help feed the world](https://www.youtube.com/watch?v=hoqPFmJpFNw) See how you can work together to help farmers produce more food for our growing population. 
-
+6. [Why Coding is the Job Skill of the Future](https://www.fastcompany.com/3060883/the-future-of-work/why-coding-is-the-job-skill-of-the-future-for-everyone)
 Let's start with a [Design Challenge for 2016](https://github.com/vesperman/DubuqueCoders/wiki/Design-Challenge-2016).
