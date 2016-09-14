@@ -7,12 +7,16 @@ Members of the Dubuque Coders work as teams to solve software and hardware probl
 1. Team YO - Web Services - Team Members TBD
 2. Team LO - Embedded Software - Team Members TBD
 
+## Mentors
+Aaron Vesperman - John Deere Systems Engineer, https://www.facebook.com/aaron.vesperman
+Drew Harwell 
+
 
 ## Schedule
 Demonstrate a working prototype on Halloween (Monday, October 31, 2016).
 
 ## Details
-We will make remote controlled jack-o-lanterns using a RaspberryPi and Amazon Web Services.  The ultimate goal would be to create something like this.  [Remote controlled Jack-o-Lantern](https://m.youtube.com/watch?v=97H0MlAh7zg)  We will start with just the LED flashing on a RaspberryPi using nodeJS. Next we would connect it to the Internet with Amazon Web Services(AWS).  The students will build something similar to this with LEDs and RaspberryPi installed inside a carved pumpkin. [IoT: raspberry pi 3 blink led from iphone](https://m.youtube.com/watch?v=5K5-Fi2Deuw)
+We will make remote controlled jack-o-lanterns using a RaspberryPi and Amazon Web Services.  The ultimate goal would be to create something like this [Remote controlled Jack-o-Lantern](https://m.youtube.com/watch?v=97H0MlAh7zg).  We will start with just the LED flashing on a RaspberryPi using nodeJS. Next we would connect it to the Internet with Amazon Web Services(AWS).  The students will prototype something similar to this video with LEDs and RaspberryPi installed inside a carved pumpkin. [IoT: raspberry pi 3 blink led from iphone](https://m.youtube.com/watch?v=5K5-Fi2Deuw)
 
 Students will use this as a starting point for AWS integration. 
 http://docs.aws.amazon.com/iot/latest/developerguide/iot-device-sdk-node.html
@@ -23,6 +27,7 @@ Plan to finish before Halloween!
 
 **[Join the project now!] (https://waffle.io/vesperman/DubuqueCoders/join)**
 
+Note: To make things interesting Aaron Vesperman will be the acting product owner and reserves the right to change the plans of this design challenge at any point in time to give the students the most real-world experience possible.   
 
 ## Tools
 1. **[AWS Educate Starter Kit](https://aws.amazon.com/education/awseducate/)** -
