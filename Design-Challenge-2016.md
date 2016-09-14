@@ -46,8 +46,7 @@ We will use this site for storing all design files, code, and instructions.
 5. http://www.bernaschina.com/en/blog/raspberrypi/cloud9-raspberry-pi/
 
 ## Recommended Self-Paced Training
-1. [The Beauty and Joy of Computing - CS Principles Part 1](https://www.edx.org/course/beauty-joy-computing-cs-principles-part-uc-berkeleyx-bjc-12x)
-2. [Introduction to Linux](https://www.edx.org/course/introduction-linux-linuxfoundationx-lfs101x-0#!)
-3. [Computer Science Principles](https://code.org/educate/csp#lessons) or watch [these videos](https://www.youtube.com/playlist?list=PLzdnOPI1iJNfV5ljCxR8BZWJRT_m_6CpB)
-
+1. [Computer Science Principles](https://code.org/educate/csp#lessons) or watch [these concept videos](https://www.youtube.com/playlist?list=PLzdnOPI1iJNfV5ljCxR8BZWJRT_m_6CpB)
+2. [The Beauty and Joy of Computing - CS Principles Part 1](https://www.edx.org/course/beauty-joy-computing-cs-principles-part-uc-berkeleyx-bjc-12x)
+3. [Introduction to Linux](https://www.edx.org/course/introduction-linux-linuxfoundationx-lfs101x-0#!)
    
