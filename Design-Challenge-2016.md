@@ -3,6 +3,9 @@ Design and build a remote controlled jack-o-lantern to experiment with coding fo
 
 ## Teams
 Members of the Dubuque Coders work as teams to solve software and hardware problems to create a working solution.
+Team YO - Web Services Team TBD
+Team LO - Embedded Software Team TBD
+
 
 ## Schedule
 Demonstrate a working prototype on Halloween (Monday, October 31, 2016).
