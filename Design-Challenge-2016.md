@@ -36,7 +36,7 @@ We will use the [AWS IoT](https://aws.amazon.com/iot/) services for our projects
 We will use this site for storing all design files, code, and instructions.
 3. **[Cloud 9](https://c9.io/)** - This is primary integrated development environment this project will use for coding.
 4. **[Node-RED](http://nodered.org/docs/hardware/raspberrypi)** - Get started with Node-RED on a Raspberry Pi.
-5. **[Waffle.io](https://waffle.io/)** - Smart & Simple Project Management for GitHub - Track project issues like a real software development team.
+5. **[Waffle.io](https://waffle.io/vesperman/DubuqueCoders/join)** - Smart & Simple Project Management for GitHub - Track project issues like a real software development team.
 
 ## Examples of existing projects for reference
 1. http://www.instructables.com/id/Halloween-IOT-Pumpkin-Patch/
